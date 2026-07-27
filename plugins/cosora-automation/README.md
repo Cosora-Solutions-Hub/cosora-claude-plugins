@@ -9,7 +9,13 @@ claude plugin marketplace add Cosora-Solutions-Hub/cosora-claude-plugins
 claude plugin install cosora-automation@cosora --scope user
 ```
 
-When Claude enables the plugin, paste the `cosora_mcp_` token from **Cosora Dashboard → Agent Connection** into the protected configuration prompt.
+Open the protected configuration prompt:
+
+```text
+/plugin configure cosora-automation@cosora
+```
+
+Paste the `cosora_mcp_` token from **Cosora Dashboard → Agent Connection** into the protected `mcp_token` field. Do not paste the token into chat.
 
 Run `/reload-plugins`, then open `/mcp`. The `cosora_automation` server must show as connected and expose tools.
 
