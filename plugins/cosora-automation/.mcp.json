@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "cosora_automation": {
+      "type": "http",
+      "url": "https://api-business-suite.cosorasolutions.com/api/mcp/v1/automation",
+      "headers": {
+        "Authorization": "Bearer ${user_config.mcp_token}"
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "cosora",
+  "description": "Official Cosora Solutions plugins for connecting Claude to production-grade business automation workflows.",
+  "owner": {
+    "name": "Cosora Solutions"
+  },
+  "plugins": [
+    {
+      "name": "cosora-automation",
+      "source": "./plugins/cosora-automation",
+      "description": "Connect Claude to Cosora Automation MCP with a master workflow skill for SEO, growth, social, and business operations.",
+      "category": "Productivity",
+      "tags": ["cosora", "automation", "mcp", "seo", "growth", "social"]
+    }
+  ]
+}

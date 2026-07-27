@@ -1,0 +1,21 @@
+{
+  "name": "cosora-automation",
+  "version": "0.1.0",
+  "description": "Connect Claude to Cosora Automation MCP and apply the recommended workflows and safety guardrails.",
+  "author": {
+    "name": "Cosora Solutions"
+  },
+  "homepage": "https://cosorasolutions.com",
+  "repository": "https://github.com/Cosora-Solutions-Hub/cosora-claude-plugins",
+  "license": "UNLICENSED",
+  "keywords": ["cosora", "automation", "mcp", "seo", "growth", "social"],
+  "userConfig": {
+    "mcp_token": {
+      "type": "string",
+      "title": "Cosora MCP token",
+      "description": "Copy the cosora_mcp_ token from Dashboard → Agent Connection.",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}
