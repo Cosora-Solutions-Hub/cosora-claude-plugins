@@ -1,0 +1,13 @@
+{
+  "name": "cosora-mail",
+  "displayName": "COSORA Mail",
+  "version": "0.1.0",
+  "description": "Connect Claude Code to COSORA MAIL MCP with per-mailbox OAuth access.",
+  "author": {
+    "name": "Cosora Solutions"
+  },
+  "homepage": "https://mail.cosorasolutions.com/mcp",
+  "repository": "https://github.com/Cosora-Solutions-Hub/cosora-claude-plugins",
+  "license": "UNLICENSED",
+  "keywords": ["cosora", "mail", "email", "mcp", "oauth"]
+}
