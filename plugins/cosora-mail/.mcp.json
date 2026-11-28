@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "cosora_mail": {
+      "type": "http",
+      "url": "https://mail.cosorasolutions.com/mcp",
+      "oauth": {
+        "clientId": "mailcow-chatgpt",
+        "callbackPort": 4050,
+        "scopes": "mail.read mail.send offline_access"
+      }
+    }
+  }
+}
