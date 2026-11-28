@@ -11,6 +11,13 @@
       "description": "Connect Claude to Cosora Automation MCP with a master workflow skill for SEO, growth, social, and business operations.",
       "category": "Productivity",
       "tags": ["cosora", "automation", "mcp", "seo", "growth", "social"]
+    },
+    {
+      "name": "cosora-mail",
+      "source": "./plugins/cosora-mail",
+      "description": "Connect Claude Code to COSORA MAIL MCP with mailbox-specific OAuth authentication.",
+      "category": "Productivity",
+      "tags": ["cosora", "mail", "email", "mcp", "oauth"]
     }
   ]
 }
