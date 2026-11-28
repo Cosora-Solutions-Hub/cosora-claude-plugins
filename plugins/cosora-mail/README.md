@@ -13,7 +13,13 @@ Then run `/mcp`, choose `cosora_mail`, and select **Authenticate**. Claude Code 
 
 The OAuth callback uses `http://localhost:4050/callback`. The COSORA OAuth server has this callback allowlisted for the public client `mailcow-chatgpt`; no client secret is used. The plugin requests `mail.read`, `mail.send`, and `offline_access`.
 
-To connect another mailbox, use a separate Claude Code connection/profile and authenticate with that mailbox's own credentials. Each OAuth token is restricted to the mailbox that signed in. Do not paste mailbox or administrator passwords into chat or repository files.
+For another mailbox, add a separately named MCP connection and authenticate that connection using the other mailbox. For example:
+
+```sh
+claude mcp add --transport http --client-id mailcow-chatgpt --callback-port 4050 cosora_mail_support https://mail.cosorasolutions.com/mcp
+```
+
+Then run `/mcp`, choose `cosora_mail_support`, and select **Authenticate**. Each OAuth token is restricted to the mailbox that signed in. Do not paste mailbox or administrator passwords into chat or repository files.
 
 ## Available tools
 
